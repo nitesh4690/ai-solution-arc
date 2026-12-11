@@ -41,3 +41,8 @@ AGENTS.md
 *.gate.lock*
 
 .DS_Store
+
+# Environment variables
+.env
+.env.*
+!.env.example
